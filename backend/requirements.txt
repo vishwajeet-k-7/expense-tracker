@@ -1,0 +1,25 @@
+# ===========================
+# Expense Tracker Backend
+# Milestone 1.1
+# ===========================
+
+# Web Framework
+fastapi>=0.116.0
+uvicorn[standard]>=0.35.0
+
+# Database
+sqlalchemy>=2.0.41
+alembic>=1.16.4
+psycopg[binary]>=3.2.9
+
+# Configuration
+pydantic-settings>=2.10.1
+python-dotenv>=1.1.1
+
+# Validation
+pydantic>=2.11.7
+
+# Development
+pytest>=8.4.1
+httpx>=0.28.1
+ruff>=0.12.1
